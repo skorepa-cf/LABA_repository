@@ -11,6 +11,7 @@ def spocitej_obsah_trojuhelniku(a: float, b: float) -> float:
 # 2. Inicializace OpenAI klienta
 client = OpenAI()
 
+#TESTY
 #uzivatelsky_dotaz = "Obsah ctverce 30 x 40?"
 #uzivatelsky_dotaz = "Obvod ctverce 30 x 40?"
 #uzivatelsky_dotaz = "Delka prepony trojuhelniku s odvesnami 30 x 40?"
